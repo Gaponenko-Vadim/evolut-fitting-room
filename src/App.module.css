@@ -1,0 +1,22 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #000000;
+}
+
+.controlsSection {
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.sceneSection {
+  flex: 1;
+  min-height: 0;
+}
+
+.wardrobeSection {
+  height: 128px;
+  flex-shrink: 0;
+}

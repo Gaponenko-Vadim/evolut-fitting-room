@@ -1,0 +1,38 @@
+.scene {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: linear-gradient(135deg, #111827 0%, #000000 100%);
+}
+
+.loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.overlay {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 10;
+}
+
+.stats {
+  background: rgba(17, 24, 39, 0.8);
+  color: #d1d5db;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
